@@ -1,0 +1,17 @@
+/Users/Apple/Third-College/CG/LastHomework/build/CMakeFiles/glad.dir
+/Users/Apple/Third-College/CG/LastHomework/build/CMakeFiles/imgui_lib.dir
+/Users/Apple/Third-College/CG/LastHomework/build/CMakeFiles/FirstOGL.dir
+/Users/Apple/Third-College/CG/LastHomework/build/CMakeFiles/edit_cache.dir
+/Users/Apple/Third-College/CG/LastHomework/build/CMakeFiles/rebuild_cache.dir
+/Users/Apple/Third-College/CG/LastHomework/build/CMakeFiles/list_install_components.dir
+/Users/Apple/Third-College/CG/LastHomework/build/CMakeFiles/install.dir
+/Users/Apple/Third-College/CG/LastHomework/build/CMakeFiles/install/local.dir
+/Users/Apple/Third-College/CG/LastHomework/build/CMakeFiles/install/strip.dir
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-build/CMakeFiles/tinyobjloader.dir
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-build/CMakeFiles/uninstall.dir
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-build/CMakeFiles/edit_cache.dir
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-build/CMakeFiles/rebuild_cache.dir
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-build/CMakeFiles/list_install_components.dir
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-build/CMakeFiles/install.dir
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-build/CMakeFiles/install/local.dir
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-build/CMakeFiles/install/strip.dir

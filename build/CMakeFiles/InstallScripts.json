@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/Apple/Third-College/CG/LastHomework/build/cmake_install.cmake",
+		"/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,14 @@
+# Target labels
+ tinyobjloader-populate
+# Source files and their labels
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-subbuild/CMakeFiles/tinyobjloader-populate
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-subbuild/CMakeFiles/tinyobjloader-populate.rule
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-subbuild/CMakeFiles/tinyobjloader-populate-complete.rule
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-subbuild/tinyobjloader-populate-prefix/src/tinyobjloader-populate-stamp/tinyobjloader-populate-build.rule
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-subbuild/tinyobjloader-populate-prefix/src/tinyobjloader-populate-stamp/tinyobjloader-populate-configure.rule
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-subbuild/tinyobjloader-populate-prefix/src/tinyobjloader-populate-stamp/tinyobjloader-populate-download.rule
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-subbuild/tinyobjloader-populate-prefix/src/tinyobjloader-populate-stamp/tinyobjloader-populate-install.rule
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-subbuild/tinyobjloader-populate-prefix/src/tinyobjloader-populate-stamp/tinyobjloader-populate-mkdir.rule
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-subbuild/tinyobjloader-populate-prefix/src/tinyobjloader-populate-stamp/tinyobjloader-populate-patch.rule
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-subbuild/tinyobjloader-populate-prefix/src/tinyobjloader-populate-stamp/tinyobjloader-populate-test.rule
+/Users/Apple/Third-College/CG/LastHomework/build/_deps/tinyobjloader-subbuild/tinyobjloader-populate-prefix/src/tinyobjloader-populate-stamp/tinyobjloader-populate-update.rule
